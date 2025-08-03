@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Recipe App</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Recipe Finder</h1>
+            <form>
+                <input type="text"
+                placeholder="Search |ex-Cake,Burger"
+                class="searchBox"
+                />
+                <button type="submit" class="searchBtn">Search</button>
+            </form>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h1>Welcome to the Recipe Finder!</h1>
+            <p>Find recipes for dishes from around the world. <br> Explore different cuisines and cooking styles!</p>
+        </section>
+        
+        <section>
+            <div class="recipe-container">
+                <h2>Search for your favourite Recipes in the Search Box.</h2>
+            </div>
+
+            <hr class="styled-hr">
+
+            <div class="recipe-details">
+                <button type="button" class="recipeCloseBtn">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+                <div class="recipe-details-content"></div>
+            </div>
+        </section>
+
+        <section class="popular-indian-dishes">
+
+            <h2>Also Read: 8 Most Popular Traditional Dishes To Eat In India</h2>
+             
+            <div class="dish-cards">
+
+                <div class="dish-info">
+                    <img src="./imgs/india-food-chicken-pakora-1120x732.jpg" alt="Popular Indian Dishes" class="dish-image">
+                    <h3>Pakora</h3>
+                    <p>Pakora is a savory, deep-fried Indian snack made with chunks of vegetables such as potato, cauliflower and eggplant, or meat of choice, which is then dipped in chickpea flour, seasoned with turmeric, salt, chili, or other spices, and deep-fried in ghee.</p>
+                </div>
+    
+                <div class="dish-info">
+                    <img src="./imgs/india-food-aloo-chaat.jpg" alt="Popular Indian Dishes" class="dish-image">
+                    <h3>Chaat</h3>
+                    <p>The name chaat encompasses a wide variety of Indian street foods, snacks, or small meals which usually combine salty, spicy, sweet, and sour flavors. They are usually small, consumed on their own as a snack, or combined with other dishes to form a big meal.</p>
+                </div>
+    
+                <div class="dish-info">
+                    <img src="./imgs/india-food-vada-pav.jpg" alt="Popular Indian Dishes" class="dish-image">
+                    <h3>Vada Pav</h3>
+                    <p>Vada Pav is a favorite sandwich-style snack from Mumbai, named after its ingredients: vada, or spicy mashed potatoes, which are deep-fried in chickpea batter; and pav, or white bread rolls. This iconic street food.</p>
+                </div>
+    
+                <div class="dish-info">
+                    <img src="./imgs/india-food-idli.jpg" alt="Popular Indian Dishes" class="dish-image">
+                    <h3>Idli</h3>
+                    <p>Idli is a traditional, savory Indian cake that is a popular breakfast item in many South Indian households, although it can be found throughout the country. It is made with a batter consisting of fermented lentils and rice, which is then steamed.</p>
+                </div>
+    
+                <div class="dish-info">
+                    <img src="./imgs/india-food-paratha.jpg" alt="Popular Indian Dishes" class="dish-image">
+                    <h3>Paratha</h3>
+                    <p>Paratha is a flaky, layered, golden-brown Indian bread, which is typically consumed for breakfast. It consists of whole wheat flour that’s baked in ghee, Indian clarified butter, and comes in round, triangular, square, or hexagonal shapes.</p>
+                </div>
+
+                <div class="dish-info">
+                    <img src="./imgs/india-food-naan.jpg" alt="Popular Indian Dishes" class="dish-image">
+                    <h3>Naan</h3>
+                    <p>Naan is a well-liked flatbread with a chewy texture. It consists of white flour, yeast, eggs, milk, salt, and sugar, baked in a tandoor oven. Its characteristic tear-drop shape is achieved due to the way that the dough droops as it cooks on the tandoor walls.</p>
+                </div>
+
+
+                <div class="dish-info">
+                    <img src="./imgs/india-food-aloo-gobi.jpg" alt="Popular Indian Dishes" class="dish-image">
+                    <h3>Aloo Gobi</h3>
+                    <p>Aloo Gobi is a vegetarian dry curry, consisting of potatoes, cauliflower, and Indian spices. It has a warm, yellow-orange color because it contains turmeric. Other common ingredients include kalonji, curry leaves, garlic, ginger, onion etc.</p>
+                </div>
+
+                <div class="dish-info">
+                    <img src="./imgs/india-food-butter-chicken.jpg" alt="Popular Indian Dishes" class="dish-image">
+                    <h3>Butter Chicken</h3>
+                    <p>A dish of tender chicken in a mildly spiced tomato sauce. It’s traditionally cooked in a tandoor (a cylindrical clay oven). The gravy is always made first by boiling down fresh tomato, garlic, and cardamom into a bright red pulp.</p>
+                </div>
+
+                <!-- <div class="dish-info">
+                    <img src="india-food-paratha.jpg" alt="Popular Indian Dishes" class="dish-image">
+                    <h3> Dal Tadka</h3>
+                    <p>This classic lentil-based dish originates from the northern parts of India. Although there are variations, the dish is usually prepared with toor dal (split yellow peas), garlic, ginger, onions, tomatoes, garam masala, turmeric, and fenugreek leaves. </p>
+                </div> -->
+
+            </div>
+        </section>
+        <hr class="styled-hr">
+        
+        <section class="mixed-documentation">
+            <h2 title="Scroll Down">Explore Diverse Recipes and Food Cultures <i class="fa-solid fa-arrow-down-long"></i> </h2>
+        
+            <div class="doc-container">
+                <!-- Card 1: Italian Pizza -->
+                <div class="doc-card">
+                    <img src="imgs/docImg1.avif" alt="Italian Pizza" class="doc-image">
+                    <h3>1. Italian Pizza</h3>
+                    <p>Pizza is an Italian flatbread topped with tomatoes, cheese, and a variety of toppings. It's famous for its crispy crust and rich flavors.</p>
+                </div>
+
+                <!-- Card 2: Japanese Sushi -->
+                <div class="doc-card">
+                    <img src="imgs/docImg2.avif" alt="Japanese Sushi" class="doc-image">
+                    <h3>2. Japanese Sushi</h3>
+                    <p>Sushi is a Japanese dish of vinegared rice combined with fresh fish or vegetables, often wrapped in seaweed.</p>
+                </div>
+
+                <!-- Card 3: Indian Butter Chicken -->
+                <div class="doc-card">
+                    <img src="imgs/docImg3.avif" alt="Indian Butter Chicken" class="doc-image">
+                    <h3>3. Indian Butter Chicken</h3>
+                    <p>Butter Chicken is a creamy, mildly spiced Indian dish with tender pieces of chicken in a rich tomato sauce.</p>
+                </div>
+
+                <!-- Card 4: Mexican Tacos -->
+                <div class="doc-card">
+                    <img src="imgs/docImg4.avif" alt="Mexican Tacos" class="doc-image">
+                    <h3>4. Mexican Tacos</h3>
+                    <p>Tacos are a traditional Mexican dish made of small, folded tortillas filled with meat, vegetables, and flavorful spices.</p>
+                </div>
+
+                <!-- Card 5: French Croissant -->
+                <div class="doc-card">
+                    <img src="imgs/docImg5.avif" alt="French Croissant" class="doc-image">
+                    <h3>5. French Croissant</h3>
+                    <p>Croissant is a flaky, buttery pastry from France, known for its crescent shape and rich, soft texture.</p>
+                </div>
+
+                <!-- Card 6: Spanish Paella -->
+                <div class="doc-card">
+                    <img src="imgs/docImg6.avif" alt="Spanish Paella" class="doc-image">
+                    <h3>6. Spanish Paella</h3>
+                    <p>Paella is a famous Spanish rice dish cooked with seafood, chicken, and a blend of spices like saffron.</p>
+                </div>
+
+                <!-- Card 7: Thai Pad Thai -->
+                <div class="doc-card">
+                    <img src="imgs/docImg7.avif" alt="Thai Pad Thai" class="doc-image">
+                    <h3>7. Thai Pad Thai</h3>
+                    <p>Pad Thai is a stir-fried noodle dish from Thailand, combining noodles, tofu, eggs, and a tangy sauce.</p>
+                </div>
+
+                <!-- Card 8: Indian Biryani -->
+                <div class="doc-card">
+                    <img src="imgs/docImg8.avif" alt="Indian Biryani" class="doc-image">
+                    <h3>8. Indian Biryani</h3>
+                    <p>Biryani is a popular Indian rice dish layered with marinated meat or vegetables, infused with spices and herbs.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2>Stay Connected</h2>
+            <ul class="social-links">
+                <li>
+                    <a title="LinkedIn" href="https://www.linkedin.com/in/sudhirmhamane/" target="_blank"><img src="./imgs/linkedin.png" alt="LinkedIn"></a>
+                </li>
+
+                <li>
+                    <a title="GitHub" href="https://github.com/sudhirmhamane/" target="_blank"><img src="./imgs/github.png" alt="GitHub"></a>
+                </li>
+
+                <li>
+                    <a title="Unstop" class="img3" href="https://unstop.com/u/SudhirM_45" target="_blank"><img src="./imgs/unstop-removebg-preview.png" alt="Unstop"></a>
+                </li>
+                <li>
+                    <a title="LeetCode" class="img4" href="https://leetcode.com/u/sudhirmhamane/" target="_blank"><img src="./imgs/leetcodenew.png" alt="LeetCode"></a>
+                </li>
+
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Recipe Finder. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/4cd655302c.js" crossorigin="anonymous"></script>
+</body>
+</html>
